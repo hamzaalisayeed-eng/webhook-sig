@@ -1,0 +1,10 @@
+{
+  "name": "webhook-sig",
+  "description": "Finds out why a webhook signature does not match, and tests that the endpoint rejects bad requests.",
+  "version": "1.0.0",
+  "author": { "name": "hamzaalisayeed-eng" },
+  "homepage": "https://github.com/hamzaalisayeed-eng/webhook-sig",
+  "repository": "https://github.com/hamzaalisayeed-eng/webhook-sig",
+  "license": "MIT",
+  "keywords": ["webhooks", "hmac", "signature", "security", "debugging", "stripe", "github"]
+}
